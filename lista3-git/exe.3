@@ -1,0 +1,14 @@
+#include <stdio.h> 
+static inline double dolarParaReal(double dolares, double cotacao) { 
+return dolares * cotacao; 
+} 
+int main() { 
+double dolares, cotacao; 
+printf("Digite a quantia em dolares: "); 
+scanf("%lf", &dolares); 
+printf("Digite a cotacao do dolar em reais: "); 
+scanf("%lf", &cotacao); 
+double resultado = dolarParaReal(dolares, cotacao); 
+printf("US$ %.2f equivalem a R$ %.2f\n", dolares, resultado); 
+return 0; 
+}
